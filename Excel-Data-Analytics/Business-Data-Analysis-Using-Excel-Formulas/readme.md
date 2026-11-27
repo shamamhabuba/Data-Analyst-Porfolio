@@ -1,4 +1,4 @@
-xcel Business Formula Integration
+Excel Business Formula Integration
 
 ## Project Overview
 This project demonstrates how Microsoft Excel formulas can be used to solve common business problems through sales data analysis.
